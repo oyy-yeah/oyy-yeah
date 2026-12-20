@@ -47,7 +47,6 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=oyy-yeah&theme=tokyonight&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=oyy-yeah&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
